@@ -1,0 +1,169 @@
+/* Shared Portal Theme for Admin, Doctor & Patient Panels */
+:root {
+  --mc-navy: #0B1F3A;
+  --mc-teal: #0D9488;
+  --mc-cyan: #06B6D4;
+  --mc-bg: #F8FAFC;
+  --mc-border: #E2E8F0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--mc-bg);
+  color: #0F172A;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-text {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+.main-sidebar.sidebar-dark-primary {
+  background: linear-gradient(180deg, #0B1F3A 0%, #102A4C 100%) !important;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-dark-primary .nav-sidebar .nav-link.active {
+  background: linear-gradient(135deg, #0D9488 0%, #06B6D4 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+}
+
+.sidebar-dark-primary .nav-sidebar .nav-link {
+  border-radius: 10px;
+  margin-bottom: 4px;
+  padding: 10px 14px;
+  color: rgba(255, 255, 255, 0.82);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-dark-primary .nav-sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.content-wrapper {
+  background-color: var(--mc-bg) !important;
+}
+
+.main-header.navbar {
+  border-bottom: 1px solid var(--mc-border) !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(8px);
+}
+
+.card {
+  border: 1px solid var(--mc-border) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04) !important;
+}
+
+.card-primary:not(.card-outline) > .card-header {
+  background: linear-gradient(135deg, #0B1F3A 0%, #0D9488 100%) !important;
+  border-radius: 15px 15px 0 0 !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0D9488 0%, #06B6D4 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  font-weight: 600;
+  min-height: 40px;
+}
+
+.btn-primary:hover {
+  opacity: 0.94;
+}
+
+.portal-kpi-card {
+  border-radius: 16px;
+  padding: 22px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(11, 31, 58, 0.12);
+}
+
+.portal-kpi-navy { background: linear-gradient(135deg, #0B1F3A 0%, #1D3B66 100%); }
+.portal-kpi-teal { background: linear-gradient(135deg, #0F766E 0%, #0D9488 100%); }
+.portal-kpi-cyan { background: linear-gradient(135deg, #0284C7 0%, #06B6D4 100%); }
+.portal-kpi-emerald { background: linear-gradient(135deg, #047857 0%, #10B981 100%); }
+
+.portal-kpi-card .kpi-label {
+  font-size: 0.84rem;
+  opacity: 0.86;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.portal-kpi-card .kpi-value {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 6px 0 2px;
+}
+
+.portal-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.portal-badge-active { background: #ECFDF5; color: #065F46; }
+.portal-badge-inactive { background: #FEF2F2; color: #991B1B; }
+.portal-badge-pending { background: #FFFBEB; color: #92400E; }
+
+.portal-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table th {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+  border-top: none !important;
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle !important;
+}
+
+.chart-box {
+  position: relative;
+  height: 300px;
+  max-height: 300px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.portal-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1060;
+  padding: 13px 18px;
+  border-radius: 12px;
+  color: #ffffff;
+  background: #0B1F3A;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.24);
+  font-weight: 500;
+}
+
+.portal-toast-success { background: #065F46; }
+.portal-toast-error { background: #991B1B; }
