@@ -1,5 +1,7 @@
 # Online Doctor Appointment System (MedCare Clinic)
 
+> **Live Deployment (Railway):** [`online-doctor-appointment-system-production.up.railway.app`](https://online-doctor-appointment-system-production.up.railway.app/) · **Portal Login:** [`/login.php`](https://online-doctor-appointment-system-production.up.railway.app/login.php) · **Admin Console:** [`/admin/index.php`](https://online-doctor-appointment-system-production.up.railway.app/admin/index.php)
+
 A full-stack **PHP 8 + MySQL/MariaDB** web application designed for **XAMPP / WAMP**. It connects patients, physicians, and clinic administrators through dedicated portals for online doctor discovery, appointment booking, schedule management, and clinical operations.
 
 ---
