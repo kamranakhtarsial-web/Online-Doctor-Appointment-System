@@ -1,10 +1,11 @@
 <?php
 declare(strict_types=1);
 
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-define('DB_NAME', 'doctor');
+define('DB_HOST', getenv('MYSQLHOST') ?: 'localhost');
+define('DB_PORT', (int)(getenv('MYSQLPORT') ?: 3306));
+define('DB_USER', getenv('MYSQLUSER') ?: 'root');
+define('DB_PASS', getenv('MYSQLPASSWORD') !== false ? getenv('MYSQLPASSWORD') : '');
+define('DB_NAME', getenv('DOCTOR_DB_NAME') ?: 'doctor');
 
 function db(): mysqli
 {
@@ -15,7 +16,7 @@ function db(): mysqli
 
     mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
     try {
-        $con = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
+        $con = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME, DB_PORT);
         $con->set_charset('utf8mb4');
     } catch (mysqli_sql_exception $e) {
         http_response_code(500);
